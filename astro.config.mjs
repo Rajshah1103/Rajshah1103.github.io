@@ -11,7 +11,7 @@ export default defineConfig({
 			favicon: '/favicon.svg',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/Rajshah1103' }],
 			sidebar: [
-				{ label: 'Software', items: ['notch-buddy', 'seatbelt', 'pullmate', 'email-engine', 'podyard', 'roleradar', 'pdf-editor'] },
+				{ label: 'Software', items: ['notch-buddy', 'seatbelt', 'pullmate', 'pdf-editor'] },
 				{ label: 'Guides', items: ['guides/extend-notch-buddy'] },
 				{ label: 'Setup', items: ['setup/tools', 'setup/apps', 'setup/workflow'] },
 			],
